@@ -50,7 +50,7 @@ export default function SiteHeader() {
 
         <div className={styles.actions}>
           <a href="https://cal.com/carrawaycapital/discovery-call" target="_blank" rel="noopener noreferrer" className="btn btn-ghost">Book a Call</a>
-          <a href="#contact" className="btn btn-primary">Start Your Qualifier</a>
+          <a href="https://apply.gocarraway.com/signup?t=a9c27f96-9f31-46d3-8651-f48de24f2aeb" target="_blank" rel="noopener noreferrer" className="btn btn-primary">Apply Online</a>
         </div>
 
         <button
@@ -75,7 +75,7 @@ export default function SiteHeader() {
         </nav>
         <div className={styles.mobileActions}>
           <a href="https://cal.com/carrawaycapital/discovery-call" target="_blank" rel="noopener noreferrer" className="btn btn-ghost" onClick={closeMenu}>Book a Call</a>
-          <a href="#contact" className="btn btn-primary" onClick={closeMenu}>Start Your Qualifier</a>
+          <a href="https://apply.gocarraway.com/signup?t=a9c27f96-9f31-46d3-8651-f48de24f2aeb" target="_blank" rel="noopener noreferrer" className="btn btn-primary" onClick={closeMenu}>Apply Online</a>
         </div>
       </div>
     </header>

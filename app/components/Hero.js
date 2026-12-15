@@ -29,10 +29,9 @@ export default function Hero() {
 
           <div className={styles.bottomRight}>
             <div className={styles.actions}>
-              <a href="#contact" className="btn btn-primary">Start Your Qualifier</a>
+              <a href="https://apply.gocarraway.com/signup?t=a9c27f96-9f31-46d3-8651-f48de24f2aeb" target="_blank" rel="noopener noreferrer" className="btn btn-primary">Apply Online</a>
               <a href="https://cal.com/carrawaycapital/discovery-call" target="_blank" rel="noopener noreferrer" className="btn btn-ghost">Book a Call</a>
             </div>
-            <p className={styles.reassurance}>No obligation. No credit impact.</p>
           </div>
         </div>
       </div>
