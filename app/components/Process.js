@@ -5,7 +5,7 @@ const STEPS = [
   {
     num: '01',
     name: 'Qualify',
-    desc: 'A 6-question qualifier scopes your situation — business type, revenue, funding need, timeline. Takes three minutes. No credit pull.',
+    desc: 'Apply online or send us a message. We scope your situation — business type, revenue, funding need, timeline.',
   },
   {
     num: '02',
