@@ -22,6 +22,7 @@ export default function FinalCTA() {
           </p>
           <div className={styles.actions}>
             <a href="#contact" className="btn btn-primary">Start Your Qualifier</a>
+            <a href="https://apply.gocarraway.com/signup?t=a9c27f96-9f31-46d3-8651-f48de24f2aeb" target="_blank" rel="noopener noreferrer" className="btn btn-ghost">Apply Online</a>
             <a href="mailto:ben@gocarraway.com" className="btn btn-ghost">Send a Direct Email</a>
           </div>
         </div>
