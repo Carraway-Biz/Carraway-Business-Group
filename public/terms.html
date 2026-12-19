@@ -14,8 +14,9 @@
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --cyan:   #2ABFBF;
-      --orange: #2ABFBF;
+      --accent:       #9D8BF2;
+      --accent-hover: #8B77EC;
+      --on-accent:    #14112B;
       --dark:   #111111;
       --dark2:  #1A1A1A;
       --dark3:  #222222;
@@ -64,7 +65,7 @@
       line-height: 1.1;
       margin-bottom: 16px;
     }
-    .page-hero h1 span { color: #2ABFBF; }
+    .page-hero h1 span { color: var(--accent); }
     .page-hero p { color: #F5F0E8; font-size: 1rem; }
 
     /* ─── Content ─── */
@@ -76,7 +77,7 @@
     .content-wrap h2 {
       font-size: 1.25rem;
       font-weight: 700;
-      color: #2ABFBF;
+      color: var(--accent);
       margin: 40px 0 12px;
     }
     .content-wrap h2:first-child { margin-top: 0; }
@@ -101,12 +102,12 @@
     .content-wrap ul li::before {
       content: "→";
       position: absolute; left: 0;
-      color: #2ABFBF;
+      color: var(--accent);
       font-weight: 700;
     }
     .highlight-box {
-      background: rgba(42,191,191,.07);
-      border: 1px solid rgba(42,191,191,.2);
+      background: color-mix(in srgb, var(--accent) 7%, transparent);
+      border: 1px solid color-mix(in srgb, var(--accent) 20%, transparent);
       border-radius: var(--radius);
       padding: 20px 24px;
       margin: 24px 0;
@@ -145,7 +146,7 @@
       font-size: 13px; color: var(--gray);
     }
     .footer-bottom a { color: var(--gray); }
-    .footer-bottom a:hover { color: #2ABFBF; }
+    .footer-bottom a:hover { color: var(--accent); }
     .footer-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
     .footer-brand-name { font-weight: 800; font-size: 15px; }
 
@@ -160,12 +161,12 @@
 <nav>
   <div class="container">
     <a href="index.html" class="nav-logo">
-      <img src="carraway-logo.png" alt="Carraway Business Capital" width="219" height="48" style="height:48px;width:auto;display:block;">
+      <img src="/carraway-logo-white.png" alt="Carraway Business Capital" width="232" height="48" style="height:48px;width:auto;display:block;">
       <div class="nav-logo-text">
         <div class="nav-logo-name">Carraway Business Capital</div>
       </div>
     </a>
-    <a href="index.html" style="font-size:14px;color:var(--cyan);font-weight:600;">← Back to Home</a>
+    <a href="index.html" style="font-size:14px;color:var(--accent);font-weight:600;">← Back to Home</a>
   </div>
 </nav>
 
@@ -182,7 +183,7 @@
 <div class="content-wrap">
 
   <div class="highlight-box">
-    <p>By using our website or engaging our services, you agree to the following terms. If you have questions, please reach out to us directly at <a href="mailto:Ben@gocarraway.com" style="color:var(--cyan);">Ben@gocarraway.com</a> before proceeding.</p>
+    <p>By using our website or engaging our services, you agree to the following terms. If you have questions, please reach out to us directly at <a href="mailto:Ben@gocarraway.com" style="color:var(--accent);">Ben@gocarraway.com</a> before proceeding.</p>
   </div>
 
   <h2>1. About Carraway Business Capital</h2>
@@ -250,8 +251,8 @@
   <h2>12. Contact Us</h2>
   <p>If you have questions about these Terms of Service, please contact us:</p>
   <ul>
-    <li>Email: <a href="mailto:Ben@gocarraway.com" style="color:var(--cyan);">Ben@gocarraway.com</a></li>
-    <li>Website: <a href="index.html" style="color:var(--cyan);">gocarraway.com</a></li>
+    <li>Email: <a href="mailto:Ben@gocarraway.com" style="color:var(--accent);">Ben@gocarraway.com</a></li>
+    <li>Website: <a href="index.html" style="color:var(--accent);">gocarraway.com</a></li>
   </ul>
 
 </div>
@@ -260,7 +261,7 @@
 <footer>
   <div class="container">
     <div class="footer-brand">
-      <img src="carraway-logo.png" alt="Carraway Business Capital" width="201" height="44" style="height:44px;width:auto;display:block;">
+      <img src="/carraway-logo-white.png" alt="Carraway Business Capital" width="213" height="44" style="height:44px;width:auto;display:block;">
       <span class="footer-brand-name">Carraway Business Capital</span>
     </div>
     <div class="footer-bottom">

@@ -202,15 +202,15 @@ function buildEmailHtml({ firstName, lastName, businessName, email, phone, busin
         <!-- Header -->
         <tr>
           <td style="background:linear-gradient(135deg,#0A0F1A,#0d1a30);padding:32px 36px;">
-            <p style="margin:0;font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#422C1F;">Carraway Business Capital</p>
+            <p style="margin:0;font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#9D8BF2;">Carraway Business Capital</p>
             <h1 style="margin:8px 0 0;font-size:22px;font-weight:800;color:#ffffff;line-height:1.3;">New Form Submission</h1>
           </td>
         </tr>
 
         <!-- Alert banner -->
         <tr>
-          <td style="background:#FF6B35;padding:12px 36px;">
-            <p style="margin:0;font-size:13px;font-weight:700;color:#ffffff;">
+          <td style="background:#9D8BF2;padding:12px 36px;">
+            <p style="margin:0;font-size:13px;font-weight:700;color:#14112B;">
               📬 A new inquiry just came in — reply within 24 hours to hit your guarantee.
             </p>
           </td>
@@ -223,8 +223,8 @@ function buildEmailHtml({ firstName, lastName, businessName, email, phone, busin
               ${row('First Name',      firstName)}
               ${row('Last Name',       lastName)}
               ${row('Business Name',   businessName)}
-              ${row('Email',           `<a href="mailto:${email}" style="color:#422C1F;text-decoration:none;">${email}</a>`)}
-              ${row('Phone',           phone ? `<a href="tel:${phone}" style="color:#422C1F;text-decoration:none;">${phone}</a>` : '')}
+              ${row('Email',           `<a href="mailto:${email}" style="color:#9D8BF2;text-decoration:none;">${email}</a>`)}
+              ${row('Phone',           phone ? `<a href="tel:${phone}" style="color:#9D8BF2;text-decoration:none;">${phone}</a>` : '')}
               ${row('Business Type',   businessType)}
               ${row('Funding Amount',  fundingAmount)}
               ${row('Message',         message ? `<span style="white-space:pre-wrap;">${message}</span>` : '')}
@@ -236,7 +236,7 @@ function buildEmailHtml({ firstName, lastName, businessName, email, phone, busin
         <tr>
           <td style="padding:24px 36px 36px;">
             <a href="mailto:${email}?subject=Re: Your Carraway Business Capital Inquiry"
-               style="display:inline-block;background:#422C1F;color:#0A0F1A;font-size:14px;font-weight:800;
+               style="display:inline-block;background:#9D8BF2;color:#14112B;font-size:14px;font-weight:800;
                       padding:14px 28px;border-radius:50px;text-decoration:none;">
               Reply to ${firstName} →
             </a>

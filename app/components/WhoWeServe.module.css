@@ -54,7 +54,7 @@
 }
 
 .industryTag:hover {
-  border-color: var(--turquoise);
+  border-color: var(--accent);
   color: var(--ink);
 }
 

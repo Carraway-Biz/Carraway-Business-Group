@@ -1,7 +1,7 @@
 /* ─── Carraway Business Capital — Design Tokens ───────────────────────────────
    2026 institutional reset (Blackstone / KKR / Apollo reference class).
    LIGHT is the dominant surface; near-black is used as two bookend
-   moments (hero + footer). Turquoise & Copper are surgical accents.
+   moments (hero + footer). A single purple accent is the only colour.
    Brown is retired as a surface — it lives only inside the SVG mark. */
 :root {
   /* Surfaces */
@@ -9,10 +9,12 @@
   --obsidian:  #0A0A0A;  /* near-black — hero + footer only */
   --mesa:      #3D2314;  /* proof block stat counters only */
 
-  /* Accents (surgical) */
+  /* Accent — the single brand colour (purple) */
+  --accent:       #9D8BF2;  /* eyebrows, rules, highlights, primary CTA, focus */
+  --accent-hover: #8B77EC;  /* primary CTA hover */
+  --on-accent:    #14112B;  /* text on an --accent fill (near-black, not white) */
+
   --sand:      #F7F0E6;  /* text/elements on dark surfaces */
-  --turquoise: #2ABFBF;  /* trust accent — eyebrow rules, icons, links */
-  --copper:    #E8732A;  /* ACTION ONLY — primary CTA */
 
   /* Text */
   --ink:       #0A0A0A;  /* near-black on light grounds */
@@ -62,18 +64,18 @@ img { max-width: 100%; display: block; }
 }
 
 /* ─── Eyebrow — the signature small detail ──────────────────────────
-   Inter caps + a crisp 1px turquoise SVG rule (rendered in the
+   Inter caps + a crisp 1px accent SVG rule (rendered in the
    component, not a CSS border, so it stays sharp at any DPI). */
 .eyebrow {
   display: inline-flex; align-items: center; gap: 12px;
   font-family: var(--font-body);
   font-size: 11px; font-weight: 600;
   letter-spacing: .18em; text-transform: uppercase;
-  color: var(--turquoise);
+  color: var(--accent);
 }
 
 /* ─── Buttons ───────────────────────────────────────────────────────
-   .btn-primary = Copper, the ONLY place copper appears. */
+   .btn-primary = solid --accent fill with --on-accent text. */
 .btn {
   display: inline-flex; align-items: center; gap: 8px;
   font-family: var(--font-body);
@@ -86,10 +88,13 @@ img { max-width: 100%; display: block; }
 .btn:hover { transform: translateY(-1px); }
 
 .btn-primary {
-  background: var(--copper); color: #fff;
-  border-color: var(--copper);
+  background: var(--accent); color: var(--on-accent);
+  border-color: var(--accent);
 }
-.btn-primary:hover { background: #d8651f; border-color: #d8651f; }
+.btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+
+/* Focus rings — keyboard focus always uses the accent */
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 /* Ghost button — adapts to its ground via currentColor */
 .btn-ghost {
