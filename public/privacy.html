@@ -14,8 +14,8 @@
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --cyan:   #2ABFBF;
-      --orange: #2ABFBF;
+      --cyan:   #6E52E0;
+      --orange: #A88DFB;
       --dark:   #111111;
       --dark2:  #1A1A1A;
       --dark3:  #222222;
@@ -43,7 +43,7 @@
     nav {
       position: fixed; top: 0; left: 0; right: 0; z-index: 100;
       height: var(--nav-h);
-      background: #422C1F;
+      background: #0A0A0A;
       border-bottom: none;
       display: flex; align-items: center;
     }
@@ -55,7 +55,7 @@
     /* ─── Page Hero ─── */
     .page-hero {
       padding: calc(var(--nav-h) + 60px) 0 60px;
-      background: #422C1F;
+      background: #0A0A0A;
       border-bottom: 1px solid #E5E7EB;
     }
     .page-hero h1 {
@@ -64,7 +64,7 @@
       line-height: 1.1;
       margin-bottom: 16px;
     }
-    .page-hero h1 span { color: #2ABFBF; }
+    .page-hero h1 span { color: #A88DFB; }
     .page-hero p { color: #F5F0E8; font-size: 1rem; }
 
     /* ─── Content ─── */
@@ -76,7 +76,7 @@
     .content-wrap h2 {
       font-size: 1.25rem;
       font-weight: 700;
-      color: #2ABFBF;
+      color: #6E52E0;
       margin: 40px 0 12px;
     }
     .content-wrap h2:first-child { margin-top: 0; }
@@ -101,12 +101,12 @@
     .content-wrap ul li::before {
       content: "→";
       position: absolute; left: 0;
-      color: #2ABFBF;
+      color: #6E52E0;
       font-weight: 700;
     }
     .highlight-box {
-      background: rgba(42,191,191,.07);
-      border: 1px solid rgba(42,191,191,.2);
+      background: rgba(110,82,224,.07);
+      border: 1px solid rgba(110,82,224,.2);
       border-radius: var(--radius);
       padding: 20px 24px;
       margin: 24px 0;
@@ -125,7 +125,7 @@
 
     /* ─── Footer ─── */
     footer {
-      background: #422C1F;
+      background: #0A0A0A;
       border-top: 1px solid rgba(255,255,255,.12);
       padding: 40px 0 28px;
     }
@@ -137,7 +137,7 @@
       font-size: 13px; color: var(--gray);
     }
     .footer-bottom a { color: var(--gray); }
-    .footer-bottom a:hover { color: #2ABFBF; }
+    .footer-bottom a:hover { color: #A88DFB; }
     .footer-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
     .footer-brand-name { font-weight: 800; font-size: 15px; }
 
@@ -152,12 +152,12 @@
 <nav>
   <div class="container">
     <a href="index.html" class="nav-logo">
-      <img src="carraway-logo.png" alt="Carraway Business Capital" width="219" height="48" style="height:48px;width:auto;display:block;">
+      <img src="carraway-logo-white.png" alt="Carraway Business Capital" width="224" height="48" style="height:48px;width:auto;display:block;">
       <div class="nav-logo-text">
         <div class="nav-logo-name">Carraway Business Capital</div>
       </div>
     </a>
-    <a href="index.html" style="font-size:14px;color:var(--cyan);font-weight:600;">← Back to Home</a>
+    <a href="index.html" style="font-size:14px;color:var(--orange);font-weight:600;">← Back to Home</a>
   </div>
 </nav>
 
@@ -253,7 +253,7 @@
 <footer>
   <div class="container">
     <div class="footer-brand">
-      <img src="carraway-logo.png" alt="Carraway Business Capital" width="201" height="44" style="height:44px;width:auto;display:block;">
+      <img src="carraway-logo-white.png" alt="Carraway Business Capital" width="205" height="44" style="height:44px;width:auto;display:block;">
       <span class="footer-brand-name">Carraway Business Capital</span>
     </div>
     <div class="footer-bottom">

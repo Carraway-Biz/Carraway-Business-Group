@@ -94,7 +94,7 @@
 
 .cardArrow {
   font-size: 18px;
-  color: var(--turquoise);
+  color: var(--accent);
   opacity: 0;
   transform: translateX(-6px);
   transition: opacity .22s ease, transform .22s ease, color .22s ease;

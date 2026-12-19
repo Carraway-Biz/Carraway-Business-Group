@@ -11,6 +11,7 @@
 /* Solid near-black on scroll, with a hairline border */
 .scrolled {
   background: var(--obsidian);
+  --accent: var(--purple);
   border-bottom: 1px solid rgba(247, 240, 230, .10);
   box-shadow: 0 1px 24px rgba(0, 0, 0, .4);
 }

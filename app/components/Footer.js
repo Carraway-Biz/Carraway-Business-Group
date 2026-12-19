@@ -17,9 +17,9 @@ export default function Footer() {
           <div className={styles.brandBlock}>
             <a href="/" className={styles.brand} aria-label="Carraway Business Capital — home">
               <img
-                src="/carraway-logo.png"
+                src="/carraway-logo-white.png"
                 alt="Carraway Business Capital"
-                width="201"
+                width="205"
                 height="44"
                 className={styles.logo}
               />

@@ -1,18 +1,19 @@
 /* ─── Carraway Business Capital — Design Tokens ───────────────────────────────
-   2026 institutional reset (Blackstone / KKR / Apollo reference class).
-   LIGHT is the dominant surface; near-black is used as two bookend
-   moments (hero + footer). Turquoise & Copper are surgical accents.
-   Brown is retired as a surface — it lives only inside the SVG mark. */
+   Black & white brand. Purple is the single accent.
+   --accent flips by ground: deep purple on light sections (readable),
+   brand purple on dark sections (set on each dark section's root). */
 :root {
   /* Surfaces */
   --white:     #FFFFFF;  /* primary light ground — ~80% of the page */
   --obsidian:  #0A0A0A;  /* near-black — hero + footer only */
-  --mesa:      #3D2314;  /* proof block stat counters only */
 
-  /* Accents (surgical) */
-  --sand:      #F7F0E6;  /* text/elements on dark surfaces */
-  --turquoise: #2ABFBF;  /* trust accent — eyebrow rules, icons, links */
-  --copper:    #E8732A;  /* ACTION ONLY — primary CTA */
+  /* Accent — brand purple */
+  --sand:          #F7F0E6;  /* text/elements on dark surfaces */
+  --purple:        #A88DFB;  /* brand purple — buttons, accents on dark */
+  --purple-hover:  #9877F7;
+  --purple-deep:   #6E52E0;  /* same hue, darker — accent text on light */
+  --on-purple:     #14112B;  /* text on purple buttons */
+  --accent:        var(--purple-deep);  /* default: light grounds */
 
   /* Text */
   --ink:       #0A0A0A;  /* near-black on light grounds */
@@ -62,18 +63,18 @@ img { max-width: 100%; display: block; }
 }
 
 /* ─── Eyebrow — the signature small detail ──────────────────────────
-   Inter caps + a crisp 1px turquoise SVG rule (rendered in the
+   Inter caps + a crisp 1px accent SVG rule (rendered in the
    component, not a CSS border, so it stays sharp at any DPI). */
 .eyebrow {
   display: inline-flex; align-items: center; gap: 12px;
   font-family: var(--font-body);
   font-size: 11px; font-weight: 600;
   letter-spacing: .18em; text-transform: uppercase;
-  color: var(--turquoise);
+  color: var(--accent);
 }
 
 /* ─── Buttons ───────────────────────────────────────────────────────
-   .btn-primary = Copper, the ONLY place copper appears. */
+   .btn-primary = brand purple with dark text. */
 .btn {
   display: inline-flex; align-items: center; gap: 8px;
   font-family: var(--font-body);
@@ -86,10 +87,10 @@ img { max-width: 100%; display: block; }
 .btn:hover { transform: translateY(-1px); }
 
 .btn-primary {
-  background: var(--copper); color: #fff;
-  border-color: var(--copper);
+  background: var(--purple); color: var(--on-purple);
+  border-color: var(--purple);
 }
-.btn-primary:hover { background: #d8651f; border-color: #d8651f; }
+.btn-primary:hover { background: var(--purple-hover); border-color: var(--purple-hover); }
 
 /* Ghost button — adapts to its ground via currentColor */
 .btn-ghost {

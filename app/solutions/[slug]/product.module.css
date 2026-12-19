@@ -1,6 +1,7 @@
 /* ── Hero band (dark) ── */
 .hero {
   background: var(--obsidian);
+  --accent: var(--purple);
   padding: calc(var(--nav-h) + 96px) 0 96px;
 }
 
@@ -106,7 +107,7 @@
 }
 
 .fitMark {
-  color: var(--turquoise);
+  color: var(--accent);
   font-weight: 600;
   flex-shrink: 0;
 }

@@ -32,9 +32,9 @@ export default function SiteHeader() {
       <div className={`container ${styles.inner}`}>
         <a href="/" className={styles.brand} aria-label="Carraway Business Capital — home" onClick={closeMenu}>
           <img
-            src="/carraway-logo.png"
+            src="/carraway-logo-white.png"
             alt="Carraway Business Capital"
-            width="219"
+            width="224"
             height="48"
             className={styles.logo}
           />

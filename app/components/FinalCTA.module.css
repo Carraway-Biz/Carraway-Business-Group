@@ -1,5 +1,6 @@
 .section {
   background: var(--obsidian);
+  --accent: var(--purple);
   padding: 120px 0 140px;
 }
 
