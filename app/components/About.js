@@ -60,7 +60,7 @@ export default function About() {
 
           <div className={styles.actions}>
             <a href="https://apply.gocarraway.com/signup?t=a9c27f96-9f31-46d3-8651-f48de24f2aeb" target="_blank" rel="noopener noreferrer" className="btn btn-primary">Apply Online</a>
-            <a href="https://cal.com/carrawaycapital/discovery-call" target="_blank" rel="noopener noreferrer" className="btn btn-ghost--dark">Book a Call</a>
+            <a href="https://cal.com/carrawaybusinesscapital/discovery-call" target="_blank" rel="noopener noreferrer" className="btn btn-ghost--dark">Book a Call</a>
           </div>
         </div>
 
